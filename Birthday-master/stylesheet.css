@@ -1319,7 +1319,7 @@ audio {
 			rgba(0,0,0,0.55),
 			rgba(0,0,0,0.55)
 		),
-		url('bg-photo.jpg') center center / cover no-repeat;
+		url('bg-photo.png') center center / cover no-repeat;
 	opacity: 0;
 	z-index: -1;
 	transition: opacity 2s ease-in-out;
