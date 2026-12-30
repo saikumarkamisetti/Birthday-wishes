@@ -176,15 +176,28 @@ $('#b7').attr('id','b77');
 $('#b8').attr('id','b88');
 $('#b9').attr('id','b99');
 
-$('#b11').animate({top:240, left: vw-400},500);
-$('#b22').animate({top:240, left: vw-300},500);
-$('#b33').animate({top:240, left: vw-200},500);
-$('#b44').animate({top:240, left: vw-100},500);
-$('#b55').animate({top:240, left: vw},500);
-$('#b66').animate({top:240, left: vw+100},500);
-$('#b77').animate({top:240, left: vw+200},500);
-$('#b88').animate({top:240, left: vw+300},500);
-$('#b99').animate({top:240, left: vw+400},500);
+if ($(window).width() <= 600) {
+	$('#b11').animate({top:310, left: vw-160},500);
+	$('#b22').animate({top:310, left: vw-120},500);
+	$('#b33').animate({top:310, left: vw-80},500);
+	$('#b44').animate({top:310, left: vw-40},500);
+	$('#b55').animate({top:310, left: vw},500);
+	$('#b66').animate({top:310, left: vw+40},500);
+	$('#b77').animate({top:310, left: vw+80},500);
+	// $('#b88').animate({top:310, left: vw+120},500);
+	// $('#b99').animate({top:310, left: vw+160},500);
+
+} else {
+	$('#b11').animate({top:240, left: vw-400},500);
+	$('#b22').animate({top:240, left: vw-300},500);
+	$('#b33').animate({top:240, left: vw-200},500);
+	$('#b44').animate({top:240, left: vw-100},500);
+	$('#b55').animate({top:240, left: vw},500);
+	$('#b66').animate({top:240, left: vw+100},500);
+	$('#b77').animate({top:240, left: vw+200},500);
+	$('#b88').animate({top:240, left: vw+300},500);
+	$('#b99').animate({top:240, left: vw+400},500);
+}
 
 		$('.balloons').css('opacity','0.9');
 		$('.balloons h2').fadeIn(3000);
